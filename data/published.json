@@ -470,6 +470,20 @@
       "created_at": "2026-12-01T02:31:06+00:00",
       "sentAt": "2026-12-01T02:31:18.067Z",
       "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7533357024282124288"
+    },
+    {
+      "canonical_url": "https://salesforce.com/news/press-releases/2026/12/01/missionforce-foundry-launch",
+      "title_key": "1737998a53879ec0",
+      "source_url": "https://www.salesforce.com/news/press-releases/2026/12/01/missionforce-foundry-launch/",
+      "title": "Salesforce Launches Missionforce Foundry to Give Government and Regulated Industries the Power to Build and Control Their Own Models",
+      "article_published": "2026-12-01T13:00:00+00:00",
+      "buffer_post_id": "6b0f4e9ba547c92df81c628e",
+      "image_url": "https://raw.githubusercontent.com/kishorebt/Salesforce-news-KISI-api/91d1881bae11bba306a42d3fbd54b42d1bbb5dfe/posts/20261201-1737998a53879ec0.png",
+      "status": "sent",
+      "attempts": 1,
+      "created_at": "2026-12-01T22:48:05+00:00",
+      "sentAt": "2026-12-01T22:48:17.197Z",
+      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7533663289222967296"
     }
   ]
 }
