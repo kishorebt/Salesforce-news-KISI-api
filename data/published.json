@@ -456,6 +456,20 @@
       "created_at": "2026-11-26T00:30:02+00:00",
       "sentAt": "2026-11-26T00:30:13.947Z",
       "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7531514615764230144"
+    },
+    {
+      "canonical_url": "https://salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai",
+      "title_key": "8d01043a4c974b11",
+      "source_url": "https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/",
+      "title": "Salesforce and AWS Bring Trusted Business Context to the AI tools Where Teams Work",
+      "article_published": "2026-11-30T13:00:00+00:00",
+      "buffer_post_id": "6b0e31609c075e0c0e30f291",
+      "image_url": "https://raw.githubusercontent.com/kishorebt/Salesforce-news-KISI-api/f0d246ed1b1e058c838b46411f9fd21d097f2668/posts/20261130-8d01043a4c974b11.png",
+      "status": "sent",
+      "attempts": 1,
+      "created_at": "2026-12-01T02:31:06+00:00",
+      "sentAt": "2026-12-01T02:31:18.067Z",
+      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7533357024282124288"
     }
   ]
 }
