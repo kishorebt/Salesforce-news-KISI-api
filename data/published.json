@@ -484,6 +484,20 @@
       "created_at": "2026-12-01T22:48:05+00:00",
       "sentAt": "2026-12-01T22:48:17.197Z",
       "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7533663289222967296"
+    },
+    {
+      "canonical_url": "https://salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement",
+      "title_key": "94ac2514ec0c528f",
+      "source_url": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/",
+      "title": "Salesforce and OpenAI Introduce ChatGPTforce, Bringing the Power of the #1 AI CRM into ChatGPT",
+      "article_published": "2026-12-02T21:05:00+00:00",
+      "buffer_post_id": "6b10909bdb5c55cc6afc63e8",
+      "image_url": "https://raw.githubusercontent.com/kishorebt/Salesforce-news-KISI-api/68a56993f24e9b7ecb77cf427074a63845c10d4e/posts/20261202-94ac2514ec0c528f.png",
+      "status": "sent",
+      "attempts": 1,
+      "created_at": "2026-12-02T21:41:57+00:00",
+      "sentAt": "2026-12-02T21:42:09.202Z",
+      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7534009033368862720"
     }
   ]
 }
