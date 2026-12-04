@@ -498,6 +498,20 @@
       "created_at": "2026-12-02T21:41:57+00:00",
       "sentAt": "2026-12-02T21:42:09.202Z",
       "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7534009033368862720"
+    },
+    {
+      "canonical_url": "https://salesforce.com/news/stories/agents-pricing-packaging-update",
+      "title_key": "e7ff542a3775fb4a",
+      "source_url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+      "title": "How Agents Will Work with Salesforce, and What It Will Cost",
+      "article_published": "2026-12-02T21:05:00+00:00",
+      "buffer_post_id": "6b121356bc85def9b1954243",
+      "image_url": "https://raw.githubusercontent.com/kishorebt/Salesforce-news-KISI-api/05e99153810d90fc2380e28129d7a6d550fa3717/posts/20261202-e7ff542a3775fb4a.png",
+      "status": "sent",
+      "attempts": 1,
+      "created_at": "2026-12-04T01:12:01+00:00",
+      "sentAt": "2026-12-04T01:12:12.613Z",
+      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7534424284006539264"
     }
   ]
 }
