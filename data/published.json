@@ -512,6 +512,20 @@
       "created_at": "2026-12-04T01:12:01+00:00",
       "sentAt": "2026-12-04T01:12:12.613Z",
       "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7534424284006539264"
+    },
+    {
+      "canonical_url": "https://salesforce.com/news/stories/fy27-q3-highlights",
+      "title_key": "cff5553ea5c48811",
+      "source_url": "https://www.salesforce.com/news/stories/fy27-q3-highlights/",
+      "title": "Salesforce Quarterly Highlights: FY27 Q3 Product Releases and Corporate Announcements",
+      "article_published": "2026-12-02T18:00:00+00:00",
+      "buffer_post_id": "6b12c61260279ccfc2a43ee3",
+      "image_url": "https://raw.githubusercontent.com/kishorebt/Salesforce-news-KISI-api/f4a5d5299059ea867c22e0bba2f6373ae76c2cb9/posts/20261202-cff5553ea5c48811.png",
+      "status": "sent",
+      "attempts": 1,
+      "created_at": "2026-12-04T13:54:37+00:00",
+      "sentAt": "2026-12-04T13:54:48.180Z",
+      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7534616197275795456"
     }
   ]
 }
