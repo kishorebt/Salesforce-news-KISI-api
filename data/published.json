@@ -526,6 +526,20 @@
       "created_at": "2026-12-04T13:54:37+00:00",
       "sentAt": "2026-12-04T13:54:48.180Z",
       "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7534616197275795456"
+    },
+    {
+      "canonical_url": "https://salesforce.com/news/stories/agent-identity-business-context",
+      "title_key": "88028ebfbb629319",
+      "source_url": "https://www.salesforce.com/news/stories/agent-identity-business-context/",
+      "title": "Salesforce Gives AI Agents Their Own Identity and a Shared Understanding of the Business",
+      "article_published": "2026-12-03T13:00:00+00:00",
+      "buffer_post_id": "6b134aa1791eaf0af22fd291",
+      "image_url": "https://raw.githubusercontent.com/kishorebt/Salesforce-news-KISI-api/849c04c793dfd44ddd54522b4f04d0c9dbc3d9cf/posts/20261203-88028ebfbb629319.png",
+      "status": "sent",
+      "attempts": 1,
+      "created_at": "2026-12-04T23:20:11+00:00",
+      "sentAt": "2026-12-04T23:20:23.037Z",
+      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7534758530512240640"
     }
   ]
 }
