@@ -554,6 +554,20 @@
       "created_at": "2026-12-05T07:59:33+00:00",
       "sentAt": "2026-12-05T07:59:44.611Z",
       "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7534889231094235137"
+    },
+    {
+      "canonical_url": "https://engineering.salesforce.com/embracing-ai-how-writing-less-code-accelerated-engineering-by-10x",
+      "title_key": "7b38bea280822790",
+      "source_url": "https://engineering.salesforce.com/embracing-ai-how-writing-less-code-accelerated-engineering-by-10x/",
+      "title": "Embracing AI: How Writing Less Code Accelerated Engineering by 10x",
+      "article_published": "2026-12-03T20:39:58+00:00",
+      "buffer_post_id": "6b1447221835e1e9e9cadbf1",
+      "image_url": "https://raw.githubusercontent.com/kishorebt/Salesforce-news-KISI-api/753aac78756f65fe4ff03bffe29be91cfe412675/posts/20261203-7b38bea280822790.png",
+      "status": "sent",
+      "attempts": 1,
+      "created_at": "2026-12-05T17:17:33+00:00",
+      "sentAt": "2026-12-05T17:17:44.772Z",
+      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7535029657427963904"
     }
   ]
 }
