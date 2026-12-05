@@ -540,6 +540,20 @@
       "created_at": "2026-12-04T23:20:11+00:00",
       "sentAt": "2026-12-04T23:20:23.037Z",
       "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7534758530512240640"
+    },
+    {
+      "canonical_url": "https://salesforce.com/news/stories/vibe-code-with-your-crm",
+      "title_key": "64a530861c7ebd66",
+      "source_url": "https://www.salesforce.com/news/stories/vibe-code-with-your-crm/",
+      "title": "Don’t vibe code your CRM — vibe code with it",
+      "article_published": "2026-12-04T16:00:00+00:00",
+      "buffer_post_id": "6b13c45a7dfe7571aa3e32c0",
+      "image_url": "https://raw.githubusercontent.com/kishorebt/Salesforce-news-KISI-api/ff5272f553115d55ff4581a939f87e2cbf1ce17e/posts/20261204-64a530861c7ebd66.png",
+      "status": "sent",
+      "attempts": 1,
+      "created_at": "2026-12-05T07:59:33+00:00",
+      "sentAt": "2026-12-05T07:59:44.611Z",
+      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7534889231094235137"
     }
   ]
 }
