@@ -568,6 +568,20 @@
       "created_at": "2026-12-05T17:17:33+00:00",
       "sentAt": "2026-12-05T17:17:44.772Z",
       "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7535029657427963904"
+    },
+    {
+      "canonical_url": "https://salesforce.com/news/stories/ask-slackbot-transition-to-slack-tips",
+      "title_key": "fb5e7145bc3e2787",
+      "source_url": "https://www.salesforce.com/news/stories/ask-slackbot-transition-to-slack-tips/",
+      "title": "Ask (a Trailblazer’s) Slackbot",
+      "article_published": "2026-12-07T16:00:00+00:00",
+      "buffer_post_id": "6b17685eca111b1e871e66f8",
+      "image_url": "https://raw.githubusercontent.com/kishorebt/Salesforce-news-KISI-api/f3ff252f5ed9fbfdb74b32a3616035226c1133b3/posts/20261207-fb5e7145bc3e2787.png",
+      "status": "sent",
+      "attempts": 1,
+      "created_at": "2026-12-08T02:16:08+00:00",
+      "sentAt": "2026-12-08T02:16:19.662Z",
+      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7535889971082072065"
     }
   ]
 }
