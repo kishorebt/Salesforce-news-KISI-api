@@ -624,6 +624,20 @@
       "created_at": "2026-12-09T18:00:23+00:00",
       "sentAt": "2026-12-09T18:00:35.009Z",
       "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7536489988717240320"
+    },
+    {
+      "canonical_url": "https://salesforce.com/news/stories/ai-shopping-brand-agents",
+      "title_key": "f93d4e970c4fb766",
+      "source_url": "https://www.salesforce.com/news/stories/ai-shopping-brand-agents/",
+      "title": "As Shopping Goes AI, Brand Agents Step up as Stores’ Star Associates",
+      "article_published": "2026-12-10T18:30:00+00:00",
+      "buffer_post_id": "6b1b90ccd26164b7b9ebc8dd",
+      "image_url": "https://raw.githubusercontent.com/kishorebt/Salesforce-news-KISI-api/17c44a48cdf0431406741755a4958c33831dc3c3/posts/20261210-f93d4e970c4fb766.png",
+      "status": "sent",
+      "attempts": 1,
+      "created_at": "2026-12-11T05:57:42+00:00",
+      "sentAt": "2026-12-11T05:57:53.795Z",
+      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7537032894599385088"
     }
   ]
 }
