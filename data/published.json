@@ -666,6 +666,20 @@
       "created_at": "2026-12-14T21:06:41+00:00",
       "sentAt": "2026-12-14T21:06:52.146Z",
       "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7538348808900853760"
+    },
+    {
+      "canonical_url": "https://salesforce.com/news/stories/video/prebuilt-ai-agents",
+      "title_key": "e355075051e0c75d",
+      "source_url": "https://www.salesforce.com/news/stories/video/prebuilt-ai-agents/",
+      "title": "What if the Agents You Need Were Already Built?",
+      "article_published": "2026-12-15T16:00:00+00:00",
+      "buffer_post_id": "6b21972b5356aafa371d120b",
+      "image_url": "https://raw.githubusercontent.com/kishorebt/Salesforce-news-KISI-api/96a26100167144982481d577843a8ef4648ec95a/posts/20261215-e355075051e0c75d.png",
+      "status": "sent",
+      "attempts": 1,
+      "created_at": "2026-12-15T19:38:30+00:00",
+      "sentAt": "2026-12-15T19:38:41.520Z",
+      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7538689006100766721"
     }
   ]
 }
