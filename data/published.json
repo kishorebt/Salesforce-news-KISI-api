@@ -680,6 +680,20 @@
       "created_at": "2026-12-15T19:38:30+00:00",
       "sentAt": "2026-12-15T19:38:41.520Z",
       "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7538689006100766721"
+    },
+    {
+      "canonical_url": "https://salesforce.com/news/stories/salesforce-in-claude-ga-announcement",
+      "title_key": "8eea8a872b6f06ce",
+      "source_url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
+      "title": "Salesforce in Claude Expands to Marketing, Revenue, and Commerce Teams, Now Generally Available",
+      "article_published": "2026-12-15T22:02:01+00:00",
+      "buffer_post_id": "6b225638434bb1a600186875",
+      "image_url": "https://raw.githubusercontent.com/kishorebt/Salesforce-news-KISI-api/76341e2fdc81545aee5dee0700ea993a8c16895a/posts/20261215-8eea8a872b6f06ce.png",
+      "status": "sent",
+      "attempts": 1,
+      "created_at": "2026-12-16T09:13:38+00:00",
+      "sentAt": "2026-12-16T09:13:49.456Z",
+      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7538894140722323456"
     }
   ]
 }
