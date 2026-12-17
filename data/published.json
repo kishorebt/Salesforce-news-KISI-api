@@ -722,6 +722,20 @@
       "created_at": "2026-12-17T06:04:53+00:00",
       "sentAt": "2026-12-17T06:05:04.394Z",
       "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7539209028145541120"
+    },
+    {
+      "canonical_url": "https://salesforce.com/news/stories/headless-ai-sales-readiness",
+      "title_key": "920b3beb0f49afb1",
+      "source_url": "https://www.salesforce.com/news/stories/headless-ai-sales-readiness/",
+      "title": "How Salesforce AI Got Sellers Ready for 11 New Products in 36 Hours",
+      "article_published": "2026-12-17T16:00:00+00:00",
+      "buffer_post_id": "6b244823a03ad803935520bc",
+      "image_url": "https://raw.githubusercontent.com/kishorebt/Salesforce-news-KISI-api/535464262d6cfc73d2d0910726a2bc2608f773bc/posts/20261217-920b3beb0f49afb1.png",
+      "status": "sent",
+      "attempts": 1,
+      "created_at": "2026-12-17T20:38:05+00:00",
+      "sentAt": "2026-12-17T20:38:17.036Z",
+      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7539428778452803584"
     }
   ]
 }
