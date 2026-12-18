@@ -750,6 +750,20 @@
       "created_at": "2026-12-18T05:35:26+00:00",
       "sentAt": "2026-12-18T05:35:36.988Z",
       "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7539564002742456320"
+    },
+    {
+      "canonical_url": "https://salesforce.com/news/stories/inside-rapid-iteration-squads",
+      "title_key": "7a1bde9e31b7b68a",
+      "source_url": "https://www.salesforce.com/news/stories/inside-rapid-iteration-squads/",
+      "title": "Strong Opinions, Fast Iteration: What Squads That Ship Have in Common",
+      "article_published": "2026-12-18T19:00:04+00:00",
+      "buffer_post_id": "6b25993da59049041a5d77fa",
+      "image_url": "https://raw.githubusercontent.com/kishorebt/Salesforce-news-KISI-api/bc5cd0c08597d6f73bc2b738e707a3a8c17a1530/posts/20261218-7a1bde9e31b7b68a.png",
+      "status": "sent",
+      "attempts": 1,
+      "created_at": "2026-12-18T20:36:23+00:00",
+      "sentAt": "2026-12-18T20:36:34.857Z",
+      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7539790737861791744"
     }
   ]
 }
