@@ -764,6 +764,20 @@
       "created_at": "2026-12-18T20:36:23+00:00",
       "sentAt": "2026-12-18T20:36:34.857Z",
       "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7539790737861791744"
+    },
+    {
+      "canonical_url": "https://engineering.salesforce.com/ai-agent-platforms-building-agents-is-easy-running-them-in-production-takes-a-platform",
+      "title_key": "03015ee3d7cdf0d8",
+      "source_url": "https://engineering.salesforce.com/ai-agent-platforms-building-agents-is-easy-running-them-in-production-takes-a-platform/",
+      "title": "AI Agent Platforms: Building Agents Is Easy. Running Them in Production Takes a Platform",
+      "article_published": "2026-12-21T22:17:34+00:00",
+      "buffer_post_id": "6b29dc90b3b57be55d0fde75",
+      "image_url": "https://raw.githubusercontent.com/kishorebt/Salesforce-news-KISI-api/c14d3bf02c52a941416022eb015e7a60602ae1cb/posts/20261221-03015ee3d7cdf0d8.png",
+      "status": "sent",
+      "attempts": 1,
+      "created_at": "2026-12-22T02:12:42+00:00",
+      "sentAt": "2026-12-22T02:12:54.020Z",
+      "externalLink": "https://www.linkedin.com/feed/update/urn:li:share:7540962538985869312"
     }
   ]
 }
